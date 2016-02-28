@@ -1,0 +1,1 @@
+![](D:\PDF\schemat_sterownika.jpg)
